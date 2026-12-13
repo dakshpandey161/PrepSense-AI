@@ -1,0 +1,247 @@
+PrepSense AI 🚀
+
+AI-Powered Mock Interview & Career Preparation Platform
+
+PrepSense AI is an intelligent interview preparation platform designed to help candidates improve their technical knowledge, communication skills, and interview performance through AI-powered mock interviews, personalized feedback, resume analysis, and real-time coding practice.
+
+The platform provides an integrated environment where users can simulate real-world interviews, receive AI-generated evaluations, track their progress, and identify areas for improvement.
+
+---
+
+✨ Key Features
+
+1. AI-Powered Mock Interviews
+
+- Generate personalized mock interviews based on job roles and difficulty levels.
+- Practice technical and behavioral interview questions.
+- Get AI-generated questions tailored to your preparation needs.
+- Receive detailed feedback and performance evaluations.
+
+2. Resume Analysis
+
+- Upload resumes in PDF format.
+- Extract resume content using PDF parsing.
+- Analyze professional experience, skills, education, and projects using Google's Gemini API.
+- Generate relevant interview questions based on resume information.
+- Manage and update uploaded resumes.
+
+3. Voice & Video Interview Practice
+
+- Simulate real interview environments.
+- Practice answering questions using voice and video.
+- Improve interview confidence and communication skills.
+
+4. Live Coding Environment
+
+- Integrated code editor powered by Monaco Editor.
+- Practice programming and technical problem-solving.
+- Prepare for coding interviews in an interactive environment.
+
+5. AI-Based Performance Evaluation
+
+- Evaluate interview responses using Google Gemini.
+- Generate feedback on answer quality and relevance.
+- Identify strengths and areas requiring improvement.
+- Provide actionable recommendations for future preparation.
+
+6. Progress Tracking & Analytics
+
+- Track interview history and performance.
+- Visualize preparation progress through interactive analytics.
+- Monitor achievements and preparation streaks.
+- Bookmark important questions for revision.
+
+7. User & Admin Management
+
+- Secure user authentication and authorization.
+- Profile management and customization.
+- Dedicated administrative dashboard.
+- Resume and account management.
+
+---
+
+🛠️ Technology Stack
+
+Category| Technologies
+Frontend| React.js, Vite
+Styling| Tailwind CSS
+Backend| Node.js, Express.js
+Database| MongoDB Atlas, Mongoose
+AI Integration| Google Gemini API
+Authentication| JWT (Access & Refresh Tokens)
+File Storage| Cloudinary
+Resume Processing| pdf-parse
+Code Editor| Monaco Editor
+Data Visualization| Recharts
+Routing| React Router
+UI Animations| Framer Motion
+Notifications| React Hot Toast
+Validation| Express Validator
+File Uploads| Multer
+
+---
+
+🏗️ System Architecture
+
+PrepSense AI follows a full-stack client-server architecture.
+
+Frontend (React + Vite)
+
+- Provides the interactive user interface.
+- Handles interview creation, practice sessions, dashboards, and analytics.
+- Communicates with backend services through API requests.
+
+Backend (Node.js + Express)
+
+- Manages application APIs and business logic.
+- Handles authentication, authorization, and request validation.
+- Processes resume uploads and coordinates AI integrations.
+- Manages interview sessions and evaluation workflows.
+
+Database (MongoDB Atlas)
+
+- Stores user profiles and application data.
+- Maintains interview records, results, and preparation history.
+- Manages resume-related information.
+
+AI Integration (Google Gemini)
+
+- Generates personalized interview questions.
+- Analyzes uploaded resumes.
+- Evaluates interview responses and generates feedback.
+
+---
+
+📂 Core Application Modules
+
+- Authentication & Authorization
+- User Dashboard
+- Interview Creation
+- Mock Interview Sessions
+- Resume Upload & Analysis
+- AI Interview Evaluation
+- Live Coding Environment
+- Interview History
+- Performance Analytics
+- Achievements & Streaks
+- Bookmarked Questions
+- User Profile & Settings
+- Admin Dashboard
+
+---
+
+⚙️ Installation & Setup
+
+Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js (LTS)
+- npm
+- MongoDB Atlas account
+- Google Gemini API key
+- Cloudinary account
+
+1. Clone the Repository
+
+git clone https://github.com/YOUR_USERNAME/PrepSense-AI.git
+cd PrepSense-AI
+
+2. Install Dependencies
+
+Install frontend and backend dependencies separately.
+
+cd frontend
+npm install
+
+cd ../backend
+npm install
+
+Note: Adjust directory names if your repository uses different folder names.
+
+3. Configure Environment Variables
+
+Create a ".env" file in the backend directory.
+
+Configure the following variables according to the names used in your application:
+
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+JWT_ACCESS_SECRET=your_access_token_secret
+JWT_REFRESH_SECRET=your_refresh_token_secret
+GEMINI_API_KEY=your_gemini_api_key
+CLOUDINARY_CLOUD_NAME=your_cloudinary_name
+CLOUDINARY_API_KEY=your_cloudinary_api_key
+CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+
+Ensure that your frontend API configuration points to the correct backend URL.
+
+Important: Never commit API keys, database credentials, or secret tokens to GitHub.
+
+4. Run the Application
+
+Start the backend:
+
+cd backend
+npm run dev
+
+Start the frontend in a separate terminal:
+
+cd frontend
+npm run dev
+
+Open the local URL provided by Vite in your browser.
+
+---
+
+🔐 Security & Validation
+
+PrepSense AI incorporates several application security and data-handling practices:
+
+- JWT-based authentication using access and refresh tokens.
+- Protected routes and authorization middleware.
+- Backend request validation using Express Validator.
+- File upload validation using Multer.
+- Resume file type and size restrictions.
+- Secure handling of environment variables.
+- Cloud-based resume storage using Cloudinary.
+
+---
+
+🎯 Project Objectives
+
+PrepSense AI aims to make interview preparation more accessible, personalized, and data-driven.
+
+The platform focuses on:
+
+- Reducing the gap between theoretical knowledge and interview readiness.
+- Providing personalized preparation through AI.
+- Helping candidates understand their strengths and weaknesses.
+- Creating a unified environment for technical and behavioral interview practice.
+- Making preparation progress measurable through analytics.
+
+---
+
+🚀 Future Enhancements
+
+- Real-time AI interviewer with conversational capabilities.
+- Advanced speech analysis and communication scoring.
+- More programming languages in the coding environment.
+- Company-specific interview preparation.
+- Personalized learning recommendations.
+- Advanced interview performance benchmarking.
+
+---
+
+👨‍💻 Contributors
+
+Developed as a Final Year B.Tech Computer Science Engineering project.
+
+Project: PrepSense AI
+Category: Full-Stack Development | Artificial Intelligence | EdTech
+
+---
+
+📄 License
+
+This project is intended for educational and development purposes. Refer to the repository's license file for usage and distribution permissions.
